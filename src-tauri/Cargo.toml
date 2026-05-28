@@ -1,6 +1,6 @@
 [package]
 name = "accountmanagement"
-version = "0.1.1-stable"
+version = "0.1.1"
 description = "A Tauri App"
 authors = ["wuying3052"]
 edition = "2021"
